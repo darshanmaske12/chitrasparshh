@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 120" width="420" height="120" role="img" aria-label="चित्रस्पर्श — Capture • Feel • Forever">
+  <defs>
+    <linearGradient id="csGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F5DC96" />
+      <stop offset="48%" stop-color="#D6A746" />
+      <stop offset="100%" stop-color="#9E731D" />
+    </linearGradient>
+    <linearGradient id="csGoldSoft" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#E8C472" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#B38528" stop-opacity="0.4" />
+    </linearGradient>
+  </defs>
+  <!-- Emblem Icon -->
+  <g transform="translate(14, 16)">
+    <!-- Subtle editorial frame corners -->
+    <path d="M0 14V2H12M76 14V2H64M0 74V86H12M76 74V86H64" fill="none" stroke="url(#csGoldSoft)" stroke-width="1.1" />
+    <!-- Camera Silhouette -->
+    <path d="M10 31C10 27.1 13.1 24 17 24H23.2L27.1 17.5C28 16 29.6 15.1 31.3 15.1H44.7C46.4 15.1 48 16 48.9 17.5L52.8 24H59C62.9 24 66 27.1 66 31V60C66 63.9 62.9 67 59 67H17C13.1 67 10 63.9 10 60V31Z" fill="none" stroke="url(#csGold)" stroke-width="2.2" stroke-linejoin="round" />
+    <circle cx="57" cy="31.5" r="2" fill="#FFFFFF" opacity="0.9" />
+    <!-- Lens Rings -->
+    <circle cx="38" cy="45.5" r="14.5" fill="none" stroke="url(#csGold)" stroke-width="1.8" />
+    <circle cx="38" cy="45.5" r="11.2" fill="none" stroke="#FFFFFF" stroke-width="0.6" stroke-opacity="0.35" />
+    <!-- 6-Blade Aperture -->
+    <g stroke="#FFFFFF" stroke-width="1.25" stroke-linecap="round" opacity="0.94">
+      <line x1="38" y1="31.6" x2="43.9" y2="41.9" />
+      <line x1="50" y1="38.5" x2="42.4" y2="48.1" />
+      <line x1="50" y1="52.5" x2="37.8" y2="52.5" />
+      <line x1="38" y1="59.4" x2="32.1" y2="49.1" />
+      <line x1="26" y1="52.5" x2="33.6" y2="42.9" />
+      <line x1="26" y1="38.5" x2="38.2" y2="38.5" />
+    </g>
+    <circle cx="38" cy="45.5" r="3.8" fill="#D6A746" fill-opacity="0.18" stroke="url(#csGold)" stroke-width="1.4" />
+  </g>
+  <!-- Vertical hair divider -->
+  <line x1="112" y1="24" x2="112" y2="96" stroke="url(#csGoldSoft)" stroke-width="1" />
+  <!-- Devanagari Brand Name -->
+  <text x="132" y="64" font-family="'Noto Serif Devanagari', 'Cormorant Garamond', serif" font-size="44" font-weight="600" fill="#FFFFFF" letter-spacing="1.2">चित्रस्पर्श</text>
+  <!-- Latin Subtitle & Tagline -->
+  <text x="134" y="88" font-family="'Plus Jakarta Sans', sans-serif" font-size="11.5" font-weight="500" fill="url(#csGold)" letter-spacing="4.2">CAPTURE • FEEL • FOREVER</text>
+</svg>
